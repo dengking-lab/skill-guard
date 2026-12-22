@@ -71,7 +71,7 @@ def render_sarif(reports: list[SkillReport]) -> str:
                     "driver": {
                         "name": "skill-guard",
                         "version": __version__,
-                        "informationUri": "https://github.com/dengking-ai/skill-guard",
+                        "informationUri": "https://github.com/dengking-lab/skill-guard",
                         "rules": list(rules_seen.values()),
                     }
                 },

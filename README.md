@@ -4,7 +4,7 @@
 
 **Zero-dependency security, integrity, and token-budget auditor + cross-agent converter for `SKILL.md`, `AGENTS.md`, `CLAUDE.md`, and Cursor `.mdc` files.**
 
-**English** · [简体中文](README.zh-CN.md) · [Browser Auditor (Zero Upload)](https://dengking-ai.github.io/skill-guard/)
+**English** · [简体中文](README.zh-CN.md) · [Browser Auditor (Zero Upload)](https://dengking-lab.github.io/skill-guard/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
@@ -32,7 +32,7 @@ Developers are installing third-party agent skills straight from X and GitHub ev
 ## Quick Start
 
 ```bash
-git clone https://github.com/dengking-ai/skill-guard.git
+git clone https://github.com/dengking-lab/skill-guard.git
 cd skill-guard
 
 # Audit a directory (exits 2 on high-severity findings for CI gates)
@@ -71,9 +71,9 @@ python3 -m unittest discover -s tests -v
 ```
 
 Part of the zero-dependency **Agent Reliability Stack**:
-- [oss-radar](https://github.com/dengking-ai/oss-radar) — Discover real trending repos & mine issue gaps
-- [skill-guard](https://github.com/dengking-ai/skill-guard) — Audit & convert `SKILL.md` / `AGENTS.md` / `.mdc`
-- [mcp-doctor](https://github.com/dengking-ai/mcp-doctor) — Probe, benchmark & lint MCP servers
+- [oss-radar](https://github.com/dengking-lab/oss-radar) — Discover real trending repos & mine issue gaps
+- [skill-guard](https://github.com/dengking-lab/skill-guard) — Audit & convert `SKILL.md` / `AGENTS.md` / `.mdc`
+- [mcp-doctor](https://github.com/dengking-lab/mcp-doctor) — Probe, benchmark & lint MCP servers
 
 ## License
 
