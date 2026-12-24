@@ -75,6 +75,17 @@ Part of the zero-dependency **Agent Reliability Stack**:
 - [skill-guard](https://github.com/dengking-lab/skill-guard) — Audit & convert `SKILL.md` / `AGENTS.md` / `.mdc`
 - [mcp-doctor](https://github.com/dengking-lab/mcp-doctor) — Probe, benchmark & lint MCP servers
 
+## Glama MCP Server Listing
+
+[![dengking-lab/skill-guard MCP server](https://glama.ai/mcp/servers/dengking-lab/skill-guard/badges/score.svg)](https://glama.ai/mcp/servers/dengking-lab/skill-guard)
+
+`skill-guard` is listed on [Glama MCP Servers](https://glama.ai/mcp/servers/dengking-lab/skill-guard), where you can:
+
+- Browse the server's tools and check its quality score.
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+A hardened non-root `Dockerfile` and `glama.json` are included in the repository root.
+
 ## License
 
 [MIT](LICENSE)
